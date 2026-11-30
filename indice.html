@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Índice del Portafolio | CNO IV - Seguridad Informática</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+
+        /* ====== LISTA DEL ÍNDICE ====== */
+        .indice-lista {
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+            margin-top: 1.2rem;
+        }
+
+        .indice-item {
+            display: grid;
+            grid-template-columns: 90px 1fr auto;
+            align-items: center;
+            gap: 1.2rem;
+            background-color: #000;
+            padding: 1rem 1.2rem;
+            border: 1px solid var(--border-tech);
+            border-left: 3px solid var(--dedsec-pink);
+            transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .indice-item:hover {
+            border-left-color: var(--dedsec-cyan);
+            transform: translateX(4px);
+        }
+
+        .indice-num {
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 1.3rem;
+            color: var(--dedsec-cyan);
+            text-align: center;
+        }
+
+        .indice-num small {
+            display: block;
+            font-size: 0.7rem;
+            color: var(--dedsec-yellow);
+            letter-spacing: 0.1em;
+        }
+
+        .indice-nombre strong {
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .indice-nombre span {
+            font-size: 0.9rem;
+            opacity: 0.75;
+        }
+
+        .indice-botones {
+            display: flex;
+            gap: 0.7rem;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+        .indice-botones .activity-button {
+            margin-top: 0;
+            padding: 0.5rem 0.9rem;
+            font-size: 0.85rem;
+        }
+
+        .btn-pdf {
+            background-color: #000 !important;
+            color: var(--dedsec-yellow) !important;
+            border: 2px solid var(--dedsec-yellow) !important;
+            box-shadow: -4px 4px 0px var(--dedsec-pink) !important;
+        }
+
+        .btn-pdf:hover {
+            background-color: var(--dedsec-yellow) !important;
+            color: #000 !important;
+        }
+
+        .resumen-total {
+            font-family: 'Share Tech Mono', monospace;
+            color: var(--dedsec-cyan);
+            margin-top: 0.5rem;
+        }
+
+        @media (max-width: 700px) {
+            .indice-item {
+                grid-template-columns: 1fr;
+                text-align: left;
+            }
+
+            .indice-num { text-align: left; }
+            .indice-botones { justify-content: flex-start; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="header-container">
+            <div class="student-info">
+                <h1 class="student-name">Jesús Israel Martínez Escobedo</h1>
+                <p class="course-badge"><i class="fa-solid fa-shield-halved"></i> CNO IV - Seguridad Informática</p>
+                <p class="academic-details">
+                    <span><i class="fa-solid fa-university"></i> Universidad Politécnica de San Luis Potosí</span> |
+                    <span><i class="fa-solid fa-calendar"></i> Semestre 2026</span>
+                </p>
+            </div>
+
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Indice.html" class="active">Índice-Portafolio</a></li>
+                    <li><a href="#parcial1">Parcial 1</a></li>
+                    <li><a href="#parcial2">Parcial 2</a></li>
+                    <li><a href="#parcial3">Parcial 3</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <main class="main-content">
+
+        <div class="dedsec-manifesto">
+            <div class="glitch-wrapper">
+                <h2 class="glitch-text" data-text="/// INDICE_PORTAFOLIO">/// INDICE_PORTAFOLIO</h2>
+            </div>
+            <p class="typewriter-text">> CNO_IV // 17_ARCHIVOS_ENCONTRADOS... [ACCESO_LIBRE]</p>
+        </div>
+
+
+        <!-- PRESENTACIÓN -->
+        <section class="section-card">
+            <h2><i class="fa-solid fa-list-check"></i> Índice de actividades</h2>
+            <p>
+                Aquí están todas las actividades y proyectos que se revisan en la materia. Cada una tiene el
+                botón para ver su página y el botón para descargar su PDF. Todo se abre en otra pestaña.
+            </p>
+            <p class="resumen-total">> 14 actividades + 3 proyectos</p>
+        </section>
+
+
+        <!-- PRIMER PARCIAL -->
+        <section id="parcial1" class="section-card">
+            <h2><i class="fa-solid fa-folder-tree"></i> Primer Parcial</h2>
+
+            <div class="indice-lista">
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>03</div>
+                    <div class="indice-nombre">
+                        <strong>No presiones Esc... todavía.</strong>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P1/Actividades/Act02.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P1/Actividades/evidencias/Act03-175325.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>04</div>
+                    <div class="indice-nombre">
+                        <strong>Una página demasiado convincente.</strong>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P1/Actividades/act04.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P1/Actividades/evidencias/Act04-175325.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>07</div>
+                    <div class="indice-nombre">
+                        <strong>Road to hall of fame</strong>
+                        <span>Lab File Path traversal - simple case.</span>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P1/Actividades/Act07.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P1/Actividades/evidencias/Act07_SimpleCase.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>08</div>
+                    <div class="indice-nombre">
+                        <strong>Road to hall of fame</strong>
+                        <span>Lab File Path traversal - traversal sequences blocked with absolute path bypass.</span>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P1/Actividades/Act08.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P1/Actividades/evidencias/Act08-PathBypass.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>09</div>
+                    <div class="indice-nombre">
+                        <strong>Road to hall of fame</strong>
+                        <span>Lab File Path traversal - traversal sequences stripped non-recursively.</span>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P1/Actividades/Act09.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P1/Actividades/evidencias/Act09-NonRecursively.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>10</div>
+                    <div class="indice-nombre">
+                        <strong>Road to hall of fame</strong>
+                        <span>Lab File Path traversal - traversal sequences stripped with superfluous url-decode.</span>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P1/Actividades/Act10.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P1/Actividades/evidencias/Act10-UrlCode.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>11</div>
+                    <div class="indice-nombre">
+                        <strong>Road to hall of fame</strong>
+                        <span>Lab File Path traversal - validation of start of path.</span>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P1/Actividades/Act11.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P1/Actividades/evidencias/Act11-Validation.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>12</div>
+                    <div class="indice-nombre">
+                        <strong>Road to hall of fame</strong>
+                        <span>Lab File Path traversal - validation of file extension with null byte bypass.</span>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P1/Actividades/Act12.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P1/Actividades/evidencias/Act12-NullByte.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>PROY</small>PR01</div>
+                    <div class="indice-nombre">
+                        <strong>De la teoría a la práctica: walkthrough en acción (guía y video).</strong>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P1/Actividades/PR.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver proyecto
+                        </a>
+                        <a href="P1/Actividades/evidencias/ProyectoP1WAP-175325.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SEGUNDO PARCIAL -->
+        <section id="parcial2" class="section-card">
+            <h2><i class="fa-solid fa-folder-tree"></i> Segundo Parcial</h2>
+
+            <div class="indice-lista">
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>13</div>
+                    <div class="indice-nombre">
+                        <strong>Red team report: pentesting My File Server 1.</strong>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P2/Actividades/Act13.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P2/Actividades/Evidencias/Act13.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>PROY</small>PR02</div>
+                    <div class="indice-nombre">
+                        <strong>Blindando la información: gobernanza y cumplimiento.</strong>
+                        <span>El ZIP trae los 4 PDF del proyecto y el log.</span>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P2/Actividades/Pr02.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver proyecto
+                        </a>
+                        <a href="P2/Actividades/Evidencias/MartinezEscobedoJesus-PR02.zip" target="_blank" rel="noopener" class="activity-button btn-pdf" download>
+                            <i class="fa-solid fa-file-zipper"></i> ZIP
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- TERCER PARCIAL -->
+        <section id="parcial3" class="section-card">
+            <h2><i class="fa-solid fa-folder-tree"></i> Tercer Parcial</h2>
+
+            <div class="indice-lista">
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>15</div>
+                    <div class="indice-nombre">
+                        <strong>La fotografía como testigo: extracción de metadatos GPS para geolocalización.</strong>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P3/Actividades/Act15.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P3/Actividades/Evidencias/MartinezEscobedoJesus-ACT15.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>16</div>
+                    <div class="indice-nombre">
+                        <strong>La verdad en los bits: adquisición forense con FTK Imager.</strong>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P3/Actividades/Act16.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P3/Actividades/Evidencias/MartinezEscobedoJesus-ACT16.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>17</div>
+                    <div class="indice-nombre">
+                        <strong>La memoria del crimen: extracción de evidencia de un volcado RAM.</strong>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P3/Actividades/Act17.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P3/Actividades/Evidencias/MartinezEscobedoJesus-Act17.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>18</div>
+                    <div class="indice-nombre">
+                        <strong>La investigación forense: la huella digital de un cibercriminal.</strong>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P3/Actividades/Act18.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P3/Actividades/Evidencias/MartinezEscobedoJesus-ACT18.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>ACT</small>19</div>
+                    <div class="indice-nombre">
+                        <strong>Los primeros minutos cuentan: adquisición forense en escenas del crimen digital.</strong>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P3/Actividades/Act19.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver actividad
+                        </a>
+                        <a href="P3/Actividades/Evidencias/MartinezEscobedoJesus-ACT19.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="indice-item">
+                    <div class="indice-num"><small>PROY</small>PR03</div>
+                    <div class="indice-nombre">
+                        <strong>Operación narcos.</strong>
+                    </div>
+                    <div class="indice-botones">
+                        <a href="P3/Actividades/Pr03.html" target="_blank" rel="noopener" class="activity-button">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver proyecto
+                        </a>
+                        <a href="P3/Actividades/Evidencias/MartinezEscobedoJesus-PR03.pdf" target="_blank" rel="noopener" class="activity-button btn-pdf">
+                            <i class="fa-solid fa-file-pdf"></i> PDF
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <p>&copy; 2026 Jesús Israel Martínez Escobedo. Todos los derechos reservados.</p>
+        <p><i class="fa-solid fa-lock"></i> Conexión Segura mediante Protocolo HTTPS / SSL</p>
+    </footer>
+
+</body>
+</html>
